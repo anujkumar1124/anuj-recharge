@@ -1,0 +1,89 @@
+https://wa.me/919341159178
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anuj Recharge</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f1f6ff;color:#172554}
+header{background:linear-gradient(120deg,#0755d9,#05ad63);color:white;padding:25px 18px;text-align:center}
+.logo{font-size:32px;font-weight:bold}
+header p{margin-bottom:0}
+.container{padding:18px;max-width:600px;margin:auto}
+.welcome{background:white;padding:20px;border-radius:15px;text-align:center;box-shadow:0 3px 12px #ccd6e5}
+h2{color:#0755d9}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.service{background:white;border-radius:14px;padding:22px 8px;text-align:center;font-weight:bold;box-shadow:0 2px 9px #d5dfed}
+.service span{display:block;font-size:30px;margin-bottom:10px}
+button{border:0;border-radius:9px;padding:13px;background:#08a85c;color:white;font-size:16px;width:100%;margin-top:12px}
+input,select{width:100%;padding:13px;margin:8px 0;border:1px solid #bbb;border-radius:8px;font-size:16px}
+.panel{background:white;padding:18px;border-radius:14px;margin-top:20px}
+footer{text-align:center;padding:25px;color:#555}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">⚡ ANUJ RECHARGE</div>
+<p>Fast • Easy • Reliable</p>
+<p>आपका अपना रिचार्ज प्लेटफॉर्म</p>
+</header>
+
+<div class="container">
+<div class="welcome">
+<h2>Welcome to Anuj Recharge</h2>
+<p>मोबाइल, DTH और बिजली बिल की सुविधा एक ही जगह।</p>
+</div>
+
+<div class="grid">
+<div class="service"><span>📱</span>Mobile Recharge</div>
+<div class="service"><span>📺</span>DTH Recharge</div>
+<div class="service"><span>⚡</span>Electricity Bill</div>
+<div class="service"><span>🏪</span>Shopkeeper Service</div>
+</div>
+
+<div class="panel">
+<h2>Recharge Request</h2>
+<form onsubmit="sendRequest(event)">
+<input id="name" placeholder="आपका नाम" required>
+<input id="mobile" type="tel" maxlength="10" placeholder="मोबाइल नंबर" required>
+<select id="operator">
+<option>Jio</option>
+<option>Airtel</option>
+<option>Vi</option>
+<option>BSNL</option>
+</select>
+<input id="amount" type="number" placeholder="Recharge Amount ₹" required>
+<button type="submit">WhatsApp पर Request भेजें</button>
+</form>
+</div>
+
+<div class="panel">
+<h2>Customer & Shopkeeper Help</h2>
+<p>सहायता के लिए हमसे संपर्क करें।</p>
+<a href="https://wa.me/919341159178">
+<button>WhatsApp Contact</button>
+</a>
+</div>
+</div>
+
+<footer>
+Anuj Recharge © 2026<br>
+Contact: 9341159178
+</footer>
+
+<script>
+function sendRequest(e){
+e.preventDefault();
+let n=document.getElementById('name').value;
+let m=document.getElementById('mobile').value;
+let o=document.getElementById('operator').value;
+let a=document.getElementById('amount').value;
+let msg="Anuj Recharge Request\nName: "+n+
+"\nMobile: "+m+"\nOperator: "+o+"\nAmount: ₹"+a;
+window.open("https://wa.me/919341159178?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+</body>
+</html>
